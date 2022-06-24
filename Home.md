@@ -1,1 +1,1 @@
-Fully functional auction website. Mainly focused on back-end logic with some basic front-end design
+
